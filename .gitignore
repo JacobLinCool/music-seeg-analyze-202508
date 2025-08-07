@@ -181,5 +181,11 @@ cython_debug/
 .cursorindexingignore
 
 *.wav
+*.mp3
 *.mat
 *.png
+assets/*
+outputs/*
+
+# mac
+.DS_Store
